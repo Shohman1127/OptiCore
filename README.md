@@ -2,8 +2,6 @@
 
 A lightweight performance optimizer for **Paper 1.21.11**. It runs quietly in the background and trims the things that cause server lag.
 
-**Author:** Shohman
-
 ## Install
 1. Download [`OptiCore.jar`](https://github.com/Shohman1127/OptiCore/raw/main/OptiCore.jar).
 2. Put the jar in your server's `plugins/` folder.
