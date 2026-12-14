@@ -5,7 +5,7 @@ Lightweight server performance optimizer with staff moderation tools for **Paper
 **Author:** Shohman
 
 ## Download
-Grab the latest `OptiCore-x.x.x.jar` from the [Releases](../../releases/latest) page and drop it into your server's `plugins/` folder.
+Download [`OptiCore.jar`](https://github.com/Shohman1127/OptiCore/raw/main/OptiCore.jar) (always the newest build) and drop it into your server's `plugins/` folder.
 
 It is also installed automatically by **OptiBoost**.
 
