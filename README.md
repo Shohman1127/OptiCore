@@ -7,7 +7,7 @@ A lightweight performance optimizer for **Paper 1.21.11**. It runs quietly in th
 2. Put the jar in your server's `plugins/` folder.
 3. Restart the server.
 
-It is also installed automatically by **OptiBoost**.
+It is also installed automatically by **TpsBoost**.
 
 ## What it does
 On a timer you control, OptiCore cleans up per chunk:
